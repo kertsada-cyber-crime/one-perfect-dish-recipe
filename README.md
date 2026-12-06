@@ -21,10 +21,10 @@ ayam dishes, while this beloved classic stands out.
 
 ## How it works
 
-`main.py` (stdlib only) writes the full recipe to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`), and
-asserts the recipe contains its ingredients section, its 7 numbered
-steps, and the dish name.
+`main.py` (stdlib only) writes the concise recipe (981 characters, within
+the 1–1000 gate) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback
+`/output/entry.txt`), and asserts the recipe contains its ingredients
+section, its 6 numbered steps, and the dish name.
 
 ```sh
 python3 main.py
